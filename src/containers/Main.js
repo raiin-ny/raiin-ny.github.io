@@ -22,7 +22,7 @@ import {useLocalStorage} from "../hooks/useLocalStorage";
 import "./Main.scss";
 
 const Main = () => {
-  const [isDark, setIsDark] = useLocalStorage("isDark", true);
+  const [isDark, setIsDark] = useLocalStorage("rainTheme-isDark", false);
   const [isShowingSplashAnimation, setIsShowingSplashAnimation] =
     useState(true);
 

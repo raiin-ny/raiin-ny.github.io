@@ -129,8 +129,12 @@
 .greeting-fullname {
   font-size: 1.25rem;
   font-weight: 500;
-  color: #a99bff;
+  color: #5b3fd6;
   margin: 0 0 10px;
+}
+
+.dark-mode .greeting-fullname {
+  color: #b3a6ff;
 }
 
 .greeting-portrait {
@@ -138,4 +142,24 @@
   max-width: 460px;
   border-radius: 20px;
   box-shadow: 0 20px 60px -15px rgba(123, 97, 255, 0.55);
+}
+
+.greeting-image-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .greeting-image-div {
+    height: auto;
+  }
+  .greeting-portrait {
+    max-width: 360px;
+    margin: 10px auto 0;
+  }
+  .greeting-fullname {
+    font-size: 1rem;
+    text-align: center;
+  }
 }
