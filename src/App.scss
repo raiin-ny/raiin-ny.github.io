@@ -28,3 +28,14 @@
 .subTitle {
   color: $subTitle;
 }
+
+/* Secondary text: solid, readable colors in both themes (WCAG AA) */
+.dark-mode .subTitle,
+.dark-mode.subTitle,
+.dark-mode.card-subtitle,
+.dark-mode .card-subtitle,
+.dark-mode.project-subtitle,
+.dark-mode.contact-subtitle,
+.dark-mode.footer-text {
+  color: #d1d9e0 !important;
+}
