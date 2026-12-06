@@ -2,12 +2,11 @@
    Built on developerFolio by Saad Pasta (GPL-3.0): https://github.com/saadpasta/developerFolio */
 
 import emoji from "react-easy-emoji";
-import splashAnimation from "./assets/lottie/splashAnimation";
 
 // Splash Screen (off: it delays the first paint for visitors and crawlers)
 const splashScreen = {
   enabled: false,
-  animation: splashAnimation,
+  animation: null,
   duration: 2000
 };
 
@@ -99,6 +98,7 @@ const bigProjects = {
   projects: [
     {
       image: "/assets/chambinuts-dashboard.webp",
+      imageAlt: "Chambi Nuts e-commerce website built by Rain Idala",
       projectName: "Chambi Nuts: E-Commerce & Inventory Platform",
       projectDesc:
         "Production e-commerce and inventory system built for a real business: customer shopping, inventory workflows, payment and shipping integrations, authentication with role-based access control, real-time workflows, and a REST API with database architecture.",
@@ -106,12 +106,14 @@ const bigProjects = {
     },
     {
       image: "/assets/zian-desktop-dashboard.webp",
+      imageAlt: "Zian Enterprise desktop POS and operations dashboard",
       projectName: "Zian Enterprise: Multi-Platform Business Management System",
       projectDesc:
         "Business management platform spanning web, desktop and mobile with shared backend services: customer-facing e-commerce, a desktop/POS app, mobile analytics, account management and real-time data synchronization. React · React Native · Expo · Electron · Node.js · Express · MongoDB · Socket.io."
     },
     {
       image: "/assets/forex-ml-training.webp",
+      imageAlt: "Forex AI machine-learning training screen with XGBoost walk-forward validation",
       projectName: "Quantitative Intelligence & Time-Series ML Platform (Forex)",
       projectDesc:
         "Full-stack machine-learning platform for forex and macro markets: XGBoost and Scikit-Learn models, leakage-aware walk-forward validation, causal feature engineering, SHAP explainability, probability calibration, Brier score, log loss, ROC-AUC and F1 evaluation, with a React/Vite dashboard and Node.js/Express backend."

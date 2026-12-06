@@ -58,6 +58,9 @@ export default function Greeting() {
               className="greeting-portrait"
               alt="Rain Idala (Rainnier Jophet Idala III), full-stack developer"
               src="/assets/profile-animation.svg"
+              width="460"
+              height="460"
+              fetchpriority="high"
             ></img>
           </div>
         </div>
