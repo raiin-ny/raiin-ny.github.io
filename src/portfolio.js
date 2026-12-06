@@ -29,6 +29,7 @@ const greeting = {
 // Social Media Links
 const socialMediaLinks = {
   github: "https://github.com/raiin-ny",
+  linkedin: "https://www.linkedin.com/in/rainidala",
   gmail: "idalarainnierjophet@gmail.com",
   onlinejobs: "https://www.onlinejobs.ph/jobseekers/info/3660605",
   display: true
