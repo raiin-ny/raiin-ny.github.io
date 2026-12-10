@@ -17,11 +17,12 @@ const illustration = {
 
 const greeting = {
   username: "Rain Idala",
-  title: "Rain Idala",
+  title: "Greetings, I'm Rain Idala",
   fullName: "Rainnier Jophet Idala III",
   roleLine: "Project Manager · Software Engineer · Philippines",
-  subTitle:
-    "Turns business ideas and requirements into working software systems, from planning and system design to development and deployment. Leads projects and builds them: requirements, architecture, sprints, frontend, backend and integrations. Also builds AI systems, including a repository-aware RAG engine and a time-series machine learning platform.",
+  subTitle: emoji(
+    "Turns business ideas and requirements into working software systems 🚀 from planning and system design to development and deployment. Leads projects and builds them: requirements, architecture, sprints, frontend, backend and integrations. Also builds AI systems, including a repository-aware RAG engine and a time-series machine learning platform."
+  ),
   resumeLink: "",
   displayGreeting: true
 };
@@ -40,13 +41,13 @@ const skillsSection = {
   title: "Capabilities",
   subTitle: "PROJECT LEADERSHIP · FULL-STACK ENGINEERING · AI/ML",
   skills: [
-    "Project leadership: requirements gathering, system architecture, sprint planning, task coordination and delivery",
-    "Full-stack engineering: web, desktop and mobile apps with React, React Native, Electron, Node.js/Express, TypeScript and Python",
-    "APIs and integrations: REST APIs, payment and shipping integrations, authentication with role-based access, real-time features",
-    "Data: MongoDB, PostgreSQL and SQL database design",
-    "AI/ML: retrieval-augmented generation (RAG), local LLMs with Ollama, XGBoost time-series models with SHAP explainability",
-    "Quality: functional, integration, system and user acceptance testing; automated test suites with pytest",
-    "IT support background: troubleshooting and explaining technical problems clearly to non-technical clients"
+    emoji("⚡ Project leadership: requirements gathering, system architecture, sprint planning, task coordination and delivery"),
+    emoji("⚡ Full-stack engineering: web, desktop and mobile apps with React, React Native, Electron, Node.js/Express, TypeScript and Python"),
+    emoji("⚡ APIs and integrations: REST APIs, payment and shipping integrations, authentication with role-based access, real-time features"),
+    emoji("⚡ Data: MongoDB, PostgreSQL and SQL database design"),
+    emoji("⚡ AI/ML: retrieval-augmented generation (RAG), local LLMs with Ollama, XGBoost time-series models with SHAP explainability"),
+    emoji("⚡ Quality: functional, integration, system and user acceptance testing; automated test suites with pytest"),
+    emoji("⚡ IT support background: troubleshooting and explaining technical problems clearly to non-technical clients")
   ],
 
   softwareSkills: [
@@ -116,8 +117,8 @@ const bigProjects = {
       footerLink: [{name: "Visit Live Project", url: "https://chambinuts.vercel.app"}]
     },
     {
-      image: "/assets/zian-desktop-dashboard.webp",
-      imageAlt: "Zian Enterprise desktop POS and operations dashboard",
+      image: "/assets/zian-web-home.webp",
+      imageAlt: "Zian Enterprise web store homepage",
       projectName: "Zian Enterprise: Multi-Platform Business Management System",
       role: "Project Manager and Full-Stack Developer · Client project",
       projectDesc:

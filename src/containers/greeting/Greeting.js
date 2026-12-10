@@ -1,5 +1,6 @@
 import React, {useContext} from "react";
 import {Fade} from "react-reveal";
+import emoji from "react-easy-emoji";
 import "./Greeting.scss";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
@@ -20,7 +21,9 @@ export default function Greeting() {
               <h1
                 className={isDark ? "dark-mode greeting-text" : "greeting-text"}
               >
-                {greeting.title}
+                {" "}
+                {greeting.title}{" "}
+                <span className="wave-emoji">{emoji("👋")}</span>
               </h1>
               <h2 className="greeting-fullname">{greeting.fullName}</h2>
               <p className="greeting-role">{greeting.roleLine}</p>
