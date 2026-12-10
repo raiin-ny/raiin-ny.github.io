@@ -161,3 +161,21 @@
   color: #cfc6ff;
   background: rgba(123, 97, 255, 0.15);
 }
+
+/* Align screenshots across cards: start every card at the top, same image box */
+.project-card {
+  justify-content: flex-start;
+}
+.project-card .project-image {
+  width: 100%;
+  height: 220px;
+  flex: 0 0 220px;
+  margin: 0 0 4px;
+  background: #0b0f16;
+}
+.project-card .project-image .card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left top;
+}
