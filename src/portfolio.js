@@ -124,6 +124,14 @@ const bigProjects = {
         "One business, three platforms: a customer-facing web store, a desktop POS for operations, and a mobile app for analytics, all sharing one backend with synchronized data.",
       sections: [
         {
+          title: "Leadership",
+          items: [
+            "Identified the business needs and defined how the system works",
+            "Chose the technology stack and designed the system architecture",
+            "Built both the frontend and the backend"
+          ]
+        },
+        {
           title: "Built",
           items: [
             "Web: customer-facing e-commerce and account workflows",
