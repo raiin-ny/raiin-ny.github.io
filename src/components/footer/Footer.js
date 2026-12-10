@@ -7,7 +7,7 @@ import StyleContext from "../../contexts/StyleContext";
 export default function Footer() {
   const {isDark} = useContext(StyleContext);
   return (
-    <Fade bottom duration={1000} distance="5px">
+    <Fade bottom duration={1000} fraction={0} distance="5px">
       <div className="footer-div">
         <p className={isDark ? "dark-mode footer-text" : "footer-text"}>
           © 2026 Rain Idala (Rainnier Jophet Idala III) · Project Manager &amp; Software Engineer, Philippines

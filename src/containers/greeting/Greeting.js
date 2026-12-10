@@ -13,7 +13,7 @@ export default function Greeting() {
     return null;
   }
   return (
-    <Fade bottom duration={1000} distance="40px">
+    <Fade bottom duration={1000} fraction={0} distance="40px">
       <div className="greet-main" id="greeting">
         <div className="greeting-main">
           <div className="greeting-text-div">
@@ -25,7 +25,6 @@ export default function Greeting() {
                 {greeting.title}{" "}
                 <span className="wave-emoji">{emoji("👋")}</span>
               </h1>
-              <h2 className="greeting-fullname">{greeting.fullName}</h2>
               <p className="greeting-role">{greeting.roleLine}</p>
               <p
                 className={

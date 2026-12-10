@@ -10,7 +10,7 @@ export default function StartupProject() {
     return null;
   }
   return (
-    <Fade bottom duration={1000} distance="20px">
+    <Fade bottom duration={1000} fraction={0} distance="20px">
       <div className="main" id="projects">
         <div>
           <h2 className="skills-heading">{bigProjects.title}</h2>

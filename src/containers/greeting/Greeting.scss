@@ -190,3 +190,14 @@
     font-size: 13px;
   }
 }
+
+/* Phone and tablet: photo above the name */
+@media (max-width: 768px) {
+  .greeting-main {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .greeting-image-div {
+    margin-bottom: 10px;
+  }
+}
