@@ -172,3 +172,21 @@
 .dark-mode .greeting-text-p {
   color: #e6edf3;
 }
+
+.greeting-role {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #374151;
+  margin: 0 0 18px;
+}
+.dark-mode .greeting-role {
+  color: #d1d9e0;
+}
+@media (max-width: 768px) {
+  .greeting-role {
+    text-align: center;
+    font-size: 13px;
+  }
+}

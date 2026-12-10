@@ -102,3 +102,94 @@
   object-fit: cover;
   object-position: left top;
 }
+
+/* Case-study layout: one project per row, screenshot beside the details */
+.projects-container {
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+.project-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 2rem;
+  align-items: start;
+  padding: 2rem;
+}
+.project-card .project-image {
+  height: 300px;
+  margin-top: 6px;
+}
+.project-card .project-detail {
+  text-align: left;
+}
+.project-card:not(:has(.project-image)) {
+  grid-template-columns: 1fr;
+}
+.project-card .card-title {
+  margin-top: 0;
+  font-size: 24px;
+  line-height: 1.3;
+}
+.case-role {
+  color: #7b61ff;
+  font-weight: 600;
+  font-size: 15px;
+  margin: 8px 0 4px;
+}
+.dark-mode .case-role {
+  color: #b3a6ff;
+}
+.case-section {
+  margin-top: 14px;
+}
+.case-heading {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 6px;
+  color: #374151;
+}
+.case-heading.dark-mode {
+  color: #d1d9e0;
+}
+.case-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 16px;
+  line-height: 1.55;
+  color: $cardSubtitle;
+}
+.case-list.dark-mode {
+  color: #d1d9e0;
+}
+.case-list li {
+  margin-bottom: 4px;
+}
+.case-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 16px 0 14px;
+}
+.case-chip {
+  font-size: 13px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(123, 97, 255, 0.45);
+  color: #4c35c4;
+  background: rgba(123, 97, 255, 0.07);
+}
+.case-chip.dark-mode {
+  color: #cfc6ff;
+  background: rgba(123, 97, 255, 0.15);
+}
+@media (max-width: 900px) {
+  .project-card {
+    grid-template-columns: 1fr;
+    padding: 1.25rem;
+    gap: 1rem;
+  }
+  .project-card .project-image {
+    height: 220px;
+  }
+}

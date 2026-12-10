@@ -17,12 +17,12 @@ const illustration = {
 
 const greeting = {
   username: "Rain Idala",
-  title: "Hi, I'm Rain Idala",
+  title: "Rain Idala",
   fullName: "Rainnier Jophet Idala III",
-  subTitle: emoji(
-    "Full-Stack Developer and AI/ML Engineer from the Philippines 🚀 I build web, desktop and mobile business systems (e-commerce, inventory, POS, API and payment integrations) and AI-powered software: RAG engines, local LLM tooling and time-series machine learning."
-  ),
-  resumeLink: "", // Set to empty to hide the button
+  roleLine: "Project Manager · Software Engineer · Philippines",
+  subTitle:
+    "Turns business ideas and requirements into working software systems, from planning and system design to development and deployment. Leads projects and builds them: requirements, architecture, sprints, frontend, backend and integrations. Also builds AI systems, including a repository-aware RAG engine and a time-series machine learning platform.",
+  resumeLink: "",
   displayGreeting: true
 };
 
@@ -37,25 +37,16 @@ const socialMediaLinks = {
 
 // Skills Section
 const skillsSection = {
-  title: "What I do",
-  subTitle:
-    "FULL-STACK WEB DEVELOPER, SYSTEM DEVELOPER AND AI/ML ENGINEER",
+  title: "Capabilities",
+  subTitle: "PROJECT LEADERSHIP · FULL-STACK ENGINEERING · AI/ML",
   skills: [
-    emoji(
-      "⚡ Full-stack web development with React, Node.js and Express, from database design to responsive front ends"
-    ),
-    emoji(
-      "⚡ Business system development: e-commerce, inventory management and POS systems across web, desktop (Electron) and mobile (React Native / Expo)"
-    ),
-    emoji(
-      "⚡ API engineering: REST APIs, payment gateway and shipping integrations, authentication and role-based access control, real-time sync with Socket.io"
-    ),
-    emoji(
-      "⚡ AI engineering: retrieval-augmented generation (RAG), code embeddings, AST analysis and local LLMs with Ollama"
-    ),
-    emoji(
-      "⚡ Machine learning: XGBoost and Scikit-Learn time-series models with leakage-aware walk-forward validation, calibration and SHAP explainability"
-    )
+    "Project leadership: requirements gathering, system architecture, sprint planning, task coordination and delivery",
+    "Full-stack engineering: web, desktop and mobile apps with React, React Native, Electron, Node.js/Express, TypeScript and Python",
+    "APIs and integrations: REST APIs, payment and shipping integrations, authentication with role-based access, real-time features",
+    "Data: MongoDB, PostgreSQL and SQL database design",
+    "AI/ML: retrieval-augmented generation (RAG), local LLMs with Ollama, XGBoost time-series models with SHAP explainability",
+    "Quality: functional, integration, system and user acceptance testing; automated test suites with pytest",
+    "IT support background: troubleshooting and explaining technical problems clearly to non-technical clients"
   ],
 
   softwareSkills: [
@@ -70,7 +61,7 @@ const skillsSection = {
     {skillName: "Docker", fontAwesomeClassname: "fab fa-docker"},
     {skillName: "Machine Learning", fontAwesomeClassname: "fas fa-brain"},
     {skillName: "Git", fontAwesomeClassname: "fab fa-git-alt"},
-    {skillName: "Cloudflare / Vercel", fontAwesomeClassname: "fas fa-cloud"}
+    {skillName: "Project Management", fontAwesomeClassname: "fas fa-tasks"}
   ],
   display: true
 };
@@ -93,16 +84,35 @@ const openSource = {
 
 // Featured projects
 const bigProjects = {
-  title: "Featured Projects",
-  subtitle:
-    "BUSINESS SYSTEMS, WEB APPLICATIONS AND AI/ML PROJECTS I HAVE BUILT",
+  title: "Selected Work",
+  subtitle: "CASE STUDIES: BUSINESS SYSTEMS AND AI/ML",
   projects: [
     {
       image: "/assets/chambinuts-dashboard.webp",
-      imageAlt: "Chambi Nuts e-commerce website built by Rain Idala",
+      imageAlt: "Chambi Nuts e-commerce website",
       projectName: "Chambi Nuts: E-Commerce & Inventory Platform",
+      role: "Project Manager and Full-Stack Developer · Production client project",
       projectDesc:
-        "Production e-commerce and inventory system built for a real business: customer shopping, inventory workflows, payment and shipping integrations, authentication with role-based access control, real-time workflows, and a REST API with database architecture.",
+        "A real business needed to sell online and manage stock in one system. The project went from business requirements to a deployed production platform.",
+      sections: [
+        {
+          title: "Leadership",
+          items: [
+            "Gathered requirements from the business and translated them into a system plan",
+            "Planned sprints, assigned tasks and coordinated the development team",
+            "Kept the timeline on track through to deployment"
+          ]
+        },
+        {
+          title: "Built",
+          items: [
+            "Customer shopping, inventory workflows and real-time operations",
+            "Payment and shipping integrations",
+            "Authentication with role-based access control",
+            "REST API and database architecture"
+          ]
+        }
+      ],
       footerLink: [{name: "Visit Live Project", url: "https://chambinuts.vercel.app"}]
     },
     {
@@ -110,19 +120,56 @@ const bigProjects = {
       imageAlt: "Zian Enterprise desktop POS and operations dashboard",
       projectName: "Zian Enterprise: Multi-Platform Business Management System",
       projectDesc:
-        "Business management platform spanning web, desktop and mobile with shared backend services: customer-facing e-commerce, a desktop/POS app, mobile analytics, account management and real-time data synchronization. React · React Native · Expo · Electron · Node.js · Express · MongoDB · Socket.io."
+        "One business, three platforms: a customer-facing web store, a desktop POS for operations, and a mobile app for analytics, all sharing one backend with synchronized data.",
+      sections: [
+        {
+          title: "Built",
+          items: [
+            "Web: customer-facing e-commerce and account workflows",
+            "Desktop: POS and business operations (Electron)",
+            "Mobile: analytics and operational visibility (React Native / Expo)",
+            "Backend: shared APIs, database services and real-time sync (Socket.io)"
+          ]
+        }
+      ],
+      stack: ["React", "React Native", "Expo", "Electron", "Node.js", "Express", "MongoDB", "Socket.io"]
     },
     {
       image: "/assets/forex-ml-training.webp",
       imageAlt: "Forex AI machine-learning training screen with XGBoost walk-forward validation",
-      projectName: "Quantitative Intelligence & Time-Series ML Platform (Forex)",
+      projectName: "Quantitative Intelligence & Time-Series ML Platform",
       projectDesc:
-        "Full-stack machine-learning platform for forex and macro markets: XGBoost and Scikit-Learn models, leakage-aware walk-forward validation, causal feature engineering, SHAP explainability, probability calibration, Brier score, log loss, ROC-AUC and F1 evaluation, with a React/Vite dashboard and Node.js/Express backend."
+        "A full-stack machine-learning platform for forex and macro markets, built around one rule: no future data may leak into training.",
+      sections: [
+        {
+          title: "Built",
+          items: [
+            "Causal feature engineering from daily prices, weekly COT reports and seasonality",
+            "XGBoost and Scikit-Learn models with leakage-aware walk-forward validation",
+            "Evaluation with calibration, Brier score, log loss, ROC-AUC and F1",
+            "SHAP explainability, with a React/Vite dashboard and Node.js/Express backend"
+          ]
+        }
+      ],
+      stack: ["Python", "XGBoost", "Scikit-Learn", "SHAP", "Pandas", "React", "Node.js", "MongoDB"]
     },
     {
       projectName: "GLINK-X: Repository Intelligence & RAG Engine",
+      role: "Personal AI engineering project",
       projectDesc:
-        "Personal AI engineering project that understands software repositories: repository-aware semantic retrieval, code chunking and embeddings, AST-based analysis, dependency mapping, context ranking within a token budget, AI-generated development plans, controlled patch execution, and Git checkpoints with rollback. Python · RAG · LLMs · Ollama · MongoDB."
+        "Finds the exact code a development task is about and packages it as evidence for an AI, then applies AI-written changes only after approval.",
+      sections: [
+        {
+          title: "Built",
+          items: [
+            "Parsing of JavaScript, TypeScript and Python with Tree-sitter (AST analysis)",
+            "Code chunking, embeddings with Ollama and repository-aware semantic retrieval",
+            "Context ranking within a token budget and AI-generated development plans",
+            "Controlled patch execution with Git checkpoints and rollback"
+          ]
+        }
+      ],
+      stack: ["Python", "RAG", "LLMs", "Ollama", "Tree-sitter", "MongoDB"]
     }
   ],
   display: true
@@ -159,9 +206,8 @@ const resumeSection = {
 };
 
 const contactInfo = {
-  title: emoji("Hire Me ☎️"),
-  subtitle:
-    "Need a full-stack web developer, a custom business system, or an AI/ML engineer? Reach out by email or on OnlineJobs.ph.",
+  title: "Contact",
+  subtitle: "For projects and collaborations: email, LinkedIn or OnlineJobs.ph.",
   number: "",
   email_address: "idalarainnierjophet@gmail.com"
 };

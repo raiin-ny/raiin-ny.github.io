@@ -10,7 +10,7 @@ export default function Footer() {
     <Fade bottom duration={1000} distance="5px">
       <div className="footer-div">
         <p className={isDark ? "dark-mode footer-text" : "footer-text"}>
-          © 2026 Rain Idala (Rainnier Jophet Idala III) · Full-Stack Developer, Philippines
+          © 2026 Rain Idala (Rainnier Jophet Idala III) · Project Manager &amp; Software Engineer, Philippines
         </p>
         <p className={isDark ? "dark-mode footer-text" : "footer-text"}>
           Theme by{" "}

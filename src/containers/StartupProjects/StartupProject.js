@@ -52,6 +52,9 @@ export default function StartupProject() {
                     >
                       {project.projectName}
                     </h3>
+                    {project.role ? (
+                      <p className="case-role">{project.role}</p>
+                    ) : null}
                     <p
                       className={
                         isDark ? "dark-mode card-subtitle" : "card-subtitle"
@@ -59,6 +62,40 @@ export default function StartupProject() {
                     >
                       {project.projectDesc}
                     </p>
+                    {project.sections
+                      ? project.sections.map((sec, j) => (
+                          <div className="case-section" key={j}>
+                            <h4
+                              className={
+                                isDark ? "dark-mode case-heading" : "case-heading"
+                              }
+                            >
+                              {sec.title}
+                            </h4>
+                            <ul
+                              className={
+                                isDark ? "dark-mode case-list" : "case-list"
+                              }
+                            >
+                              {sec.items.map((item, k) => (
+                                <li key={k}>{item}</li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))
+                      : null}
+                    {project.stack ? (
+                      <div className="case-stack">
+                        {project.stack.map((t, k) => (
+                          <span
+                            key={k}
+                            className={isDark ? "dark-mode case-chip" : "case-chip"}
+                          >
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                    ) : null}
                     {project.footerLink ? (
                       <div className="project-card-footer">
                         {project.footerLink.map((link, i) => {
