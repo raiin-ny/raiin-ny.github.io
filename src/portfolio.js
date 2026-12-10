@@ -119,6 +119,7 @@ const bigProjects = {
       image: "/assets/zian-desktop-dashboard.webp",
       imageAlt: "Zian Enterprise desktop POS and operations dashboard",
       projectName: "Zian Enterprise: Multi-Platform Business Management System",
+      role: "Project Manager and Full-Stack Developer · Client project",
       projectDesc:
         "One business, three platforms: a customer-facing web store, a desktop POS for operations, and a mobile app for analytics, all sharing one backend with synchronized data.",
       sections: [
@@ -138,6 +139,7 @@ const bigProjects = {
       image: "/assets/forex-ml-training.webp",
       imageAlt: "Forex AI machine-learning training screen with XGBoost walk-forward validation",
       projectName: "Quantitative Intelligence & Time-Series ML Platform",
+      role: "Personal machine learning project",
       projectDesc:
         "A full-stack machine-learning platform for forex and macro markets, built around one rule: no future data may leak into training.",
       sections: [
