@@ -17,7 +17,7 @@ const illustration = {
 
 const greeting = {
   username: "Rain Idala",
-  title: "Greetings, I'm Rain Idala",
+  title: "Hi, I'm Rain Idala",
   fullName: "Rainnier Jophet Idala III",
   roleLine: "Project Manager · Software Engineer · Philippines",
   subTitle: emoji(
