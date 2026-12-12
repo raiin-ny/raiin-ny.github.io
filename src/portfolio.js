@@ -19,7 +19,7 @@ const greeting = {
   username: "Rain Idala",
   title: "Hi, I'm Rain Idala",
   fullName: "Rainnier Jophet Idala III",
-  roleLine: "Project Manager · Software Engineer · Philippines",
+  roleLine: "Project Manager · Software Engineer · AI Engineer",
   subTitle: emoji(
     "Turns business ideas and requirements into working software systems 🚀 from planning and system design to development and deployment. Leads projects and builds them: requirements, architecture, sprints, frontend, backend and integrations. Also builds AI systems, including a repository-aware RAG engine and a time-series machine learning platform."
   ),

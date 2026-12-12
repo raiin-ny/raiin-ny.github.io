@@ -47,8 +47,29 @@ export default function Contact() {
               >
                 {contactInfo.email_address}
               </a>
-              <br />
-              <br />
+              <ul className="contact-links">
+                <li>
+                  LinkedIn:{" "}
+                  <a href="https://www.linkedin.com/in/rainidala" rel="me">
+                    linkedin.com/in/rainidala
+                  </a>
+                </li>
+                <li>
+                  GitHub:{" "}
+                  <a href="https://github.com/raiin-ny" rel="me">
+                    github.com/raiin-ny
+                  </a>
+                </li>
+                <li>
+                  OnlineJobs.ph:{" "}
+                  <a
+                    href="https://www.onlinejobs.ph/jobseekers/info/3660605"
+                    rel="me"
+                  >
+                    onlinejobs.ph/jobseekers/info/3660605
+                  </a>
+                </li>
+              </ul>
               <SocialMedia />
             </div>
           </div>

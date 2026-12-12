@@ -12,6 +12,8 @@ export default function socialMedia() {
         <a
           href={socialMediaLinks.github}
           className="icon-button github"
+          aria-label="GitHub profile of Rain Idala (github.com/raiin-ny)"
+          title="GitHub profile of Rain Idala (github.com/raiin-ny)"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -24,6 +26,8 @@ export default function socialMedia() {
         <a
           href={socialMediaLinks.linkedin}
           className="icon-button linkedin"
+          aria-label="LinkedIn profile of Rain Idala (linkedin.com/in/rainidala)"
+          title="LinkedIn profile of Rain Idala (linkedin.com/in/rainidala)"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -36,6 +40,8 @@ export default function socialMedia() {
         <a
           href={`mailto:${socialMediaLinks.gmail}`}
           className="icon-button google"
+          aria-label="Email Rain Idala"
+          title="Email Rain Idala"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -48,9 +54,10 @@ export default function socialMedia() {
         <a
           href={socialMediaLinks.onlinejobs}
           className="icon-button onlinejobs"
+          aria-label="OnlineJobs.ph profile of Rain Idala"
           target="_blank"
           rel="me noopener noreferrer"
-          title="Hire me on OnlineJobs.ph"
+          title="OnlineJobs.ph profile of Rain Idala"
         >
           <i className="fas fa-briefcase"></i>
           <span></span>

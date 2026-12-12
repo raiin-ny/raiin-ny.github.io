@@ -85,3 +85,28 @@
     display: none;
   }
 }
+
+.contact-links {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 18px;
+  font-size: 16px;
+  line-height: 1.9;
+}
+.contact-links a {
+  color: #5b3fd6;
+  text-decoration: none;
+  word-break: break-all;
+}
+.dark-mode .contact-links a {
+  color: #b3a6ff;
+}
+.contact-links a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 768px) {
+  .contact-links {
+    text-align: center;
+    font-size: 14px;
+  }
+}
