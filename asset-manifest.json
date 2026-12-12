@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.271d7280.css",
-    "main.js": "/static/js/main.e007d227.js",
+    "main.js": "/static/js/main.92c21f3c.js",
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/Agustina.woff": "/static/media/Agustina.eb0c59dda4cc308cba96.woff",
     "static/media/contactMailDark.svg": "/static/media/contactMailDark.1db650d351729a0f17b4e3104e6a7b7a.svg",
@@ -9,10 +9,10 @@
     "index.html": "/index.html",
     "static/media/resume.pdf": "/static/media/resume.f0f733dd3cd732b39262.pdf",
     "main.271d7280.css.map": "/static/css/main.271d7280.css.map",
-    "main.e007d227.js.map": "/static/js/main.e007d227.js.map"
+    "main.92c21f3c.js.map": "/static/js/main.92c21f3c.js.map"
   },
   "entrypoints": [
     "static/css/main.271d7280.css",
-    "static/js/main.e007d227.js"
+    "static/js/main.92c21f3c.js"
   ]
 }
