@@ -218,7 +218,7 @@ const resumeSection = {
 
 const contactInfo = {
   title: "Contact",
-  subtitle: "For projects and collaborations: email, LinkedIn or OnlineJobs.ph.",
+  subtitle: "For projects and collaborations: email or LinkedIn.",
   number: "",
   email_address: "idalarainnierjophet@gmail.com"
 };

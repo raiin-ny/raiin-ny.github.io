@@ -60,15 +60,6 @@ export default function Contact() {
                     github.com/raiin-ny
                   </a>
                 </li>
-                <li>
-                  OnlineJobs.ph:{" "}
-                  <a
-                    href="https://www.onlinejobs.ph/jobseekers/info/3660605"
-                    rel="me"
-                  >
-                    onlinejobs.ph/jobseekers/info/3660605
-                  </a>
-                </li>
               </ul>
               <SocialMedia />
             </div>
